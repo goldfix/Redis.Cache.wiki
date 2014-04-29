@@ -13,4 +13,6 @@ h4. Nuget Package
 
 Here: https://www.nuget.org/packages/Redis.Cache/
 
+h4. Configuration Parameters
+
 
