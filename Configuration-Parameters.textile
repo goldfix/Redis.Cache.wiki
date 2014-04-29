@@ -39,7 +39,8 @@ Is possible to set "Sliding expiration" and "Absolute expiration" at the same ti
 Format: TimaStamp (hh:mm:ss)
 
 Sample:
-Key 1: 
+
+Set Key 1: 
 * Sliding Expiration set to: 00:00:05
 * Absolute Expiration set to: 00:00:15
 
