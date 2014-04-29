@@ -57,11 +57,12 @@ Set Key 1:
 * Absolute Expiration set to: 00:00:15
 
 First Access Key 1:
-* Sliding Expiration set to: 00:00:05 + 00:00:05 == 00:00:10
+* Sliding Expiration set to: 00:00:05 + 00:00:05 == 00:00:10 (Update Sliding Expiration)
 * Absolute Expiration set to: 00:00:15
 
 Second Access Key 1:
-* Sliding Expiration set to: 00:00:10 + 00:00:05 == 00:00:15
+* Sliding Expiration set to: 00:00:10 + 00:00:05 == 00:00:15 (Update Sliding Expiration)
+
 * Absolute Expiration set to: 00:00:15
 
 Third Access Key 1: Key is DELETED
