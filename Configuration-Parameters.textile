@@ -76,7 +76,7 @@ Number of database in Redis Server
 
 h4. Parameter "UseList"
 
-Only value supported: UseList
+Only value supported: *UseList*
 
 h4. Parameter "UseCompression"
 
