@@ -87,7 +87,7 @@ h4. Parameter "RedisDatabase"
 
 Number of database in Redis Server
 
-h4. Parameter "UseList"
+h4. Parameter "TypeStorage"
 
 Only value supported: *UseList*
 
