@@ -26,3 +26,31 @@ h4. Default Configuration
     </applicationSettings>
 
 </code></pre>
+
+h4. Parameter "DefaultAbsoluteExpiration"
+
+Set default absolute expiration of keys and values. 
+Format: TimaStamp (hh:mm:ss)
+
+h4. Parameter "DefaultSlidingExpiration"
+
+Set default sliding expiration of keys and values. Every time keys and values are read, the sliding expiration is updated of value set. 
+Is possible to set "Sliding expiration" and "Absolute expiration" at the same time.
+Format: TimaStamp (hh:mm:ss)
+
+Sample:
+Key 1: 
+* Sliding Expiration set to: 00:00:05
+* Absolute Expiration set to: 00:00:15
+
+First Access Key 1:
+* Sliding Expiration set to: 00:00:05 + 00:00:05 == 00:00:10
+* Absolute Expiration set to: 00:00:15
+
+Second Access Key 1:
+* Sliding Expiration set to: 00:00:10 + 00:00:05 == 00:00:15
+* Absolute Expiration set to: 00:00:15
+
+Third Access Key 1: Key is DELETED
+* Sliding Expiration set to: 00:00:15 + 00:00:05 == 00:00:20 > Absolute Expiration
+* Absolute Expiration set to: 00:00:15 
