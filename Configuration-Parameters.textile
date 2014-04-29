@@ -55,3 +55,29 @@ Second Access Key 1:
 Third Access Key 1: Key is DELETED
 * Sliding Expiration set to: 00:00:15 + 00:00:05 == 00:00:20 > Absolute Expiration
 * Absolute Expiration set to: 00:00:15 
+
+h4. Parameter "RedisConnectionString"
+
+Please view here: "https://github.com/StackExchange/StackExchange.Redis/blob/master/Docs/Configuration.md":https://github.com/StackExchange/StackExchange.Redis/blob/master/Docs/Configuration.md
+
+Sample: 
+<pre><code>
+redis0:6379,redis1:6380, keepAlive=180, version=2.8.8, $CLIENT=,$CLUSTER=,$CONFIG=,$ECHO=,$INFO=,$PING=
+</code></pre>
+
+* redis0:6379,redis1:6380, :: Node/s Redis Server
+* keepAlive=180 :: keep alive
+* version=2.8.8 :: Redis Server version
+* $CLIENT=,$CLUSTER=,$CONFIG=,$ECHO=,$INFO=,$PING= :: Renaming Commands
+
+h4. Parameter "RedisDatabase"
+
+Number of database in Redis Server
+
+h4. Parameter "UseList"
+
+Only value supported: UseList
+
+h4. Parameter "UseCompression"
+
+If *True* active compression for values.
