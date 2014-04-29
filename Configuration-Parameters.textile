@@ -2,6 +2,12 @@ h4. Default Configuration
 
 <pre><code>
 
+<configuration>
+    <configSections>
+        <sectionGroup name="applicationSettings" type="System.Configuration.ApplicationSettingsGroup, System, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+            <section name="Redis.Cache.Properties.Settings" type="System.Configuration.ClientSettingsSection, System, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" requirePermission="false" />
+        </sectionGroup>
+    </configSections>
     <applicationSettings>
         <Redis.Cache.Properties.Settings>
             <setting name="DefaultAbsoluteExpiration" serializeAs="String">
@@ -12,6 +18,11 @@ h4. Default Configuration
             </setting>
             <setting name="RedisConnectionString" serializeAs="String">
                 <value>127.0.0.1:6379</value>
+                <!--  redis0:6379,redis1:6380, :: Node Redis Server
+                      keepAlive=180,
+                      version=2.8.8,
+                      $CLIENT=,$CLUSTER=,$CONFIG=,$ECHO=,$INFO=,$PING= :: Renaming Commands (Please view here: https://github.com/StackExchange/StackExchange.Redis/blob/master/Docs/Configuration.md)
+                -->
             </setting>
             <setting name="RedisDatabase" serializeAs="String">
                 <value>0</value>
@@ -20,10 +31,11 @@ h4. Default Configuration
                 <value>UseList</value>
             </setting>
             <setting name="UseCompression" serializeAs="String">
-                <value>True</value>
+                <value>False</value>
             </setting>
         </Redis.Cache.Properties.Settings>
     </applicationSettings>
+</configuration>
 
 </code></pre>
 
