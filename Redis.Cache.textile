@@ -1,7 +1,7 @@
 Small library for manage cache with Redis.
 
-Feature
--------
+h3. Feature
+
 
 * Language C# Framework .NET 4.x
 * Support Extending and Absolute TTL (At the same time)
@@ -9,8 +9,7 @@ Feature
 * ... and automatically serialization and de-serialization object.
 * Support to compression.
 
-Nuget Package
--------------
+h4. Nuget Package
 
 Here: https://www.nuget.org/packages/Redis.Cache/
 
