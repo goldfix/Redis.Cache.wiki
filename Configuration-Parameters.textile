@@ -71,7 +71,8 @@ Third Access Key 1: Key is DELETED
 
 h4. Parameter "RedisConnectionString"
 
-Please view here: "https://github.com/StackExchange/StackExchange.Redis/blob/master/Docs/Configuration.md":https://github.com/StackExchange/StackExchange.Redis/blob/master/Docs/Configuration.md
+Please view here: 
+"https://github.com/StackExchange/StackExchange.Redis/blob/master/Docs/Configuration.md":https://github.com/StackExchange/StackExchange.Redis/blob/master/Docs/Configuration.md
 
 Sample: 
 <pre><code>
