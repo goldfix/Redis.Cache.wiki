@@ -42,13 +42,13 @@ h4. Default Configuration
 h4. Parameter "DefaultAbsoluteExpiration"
 
 Set default absolute expiration of keys and values. 
-Format: TimaStamp (hh:mm:ss)
+Format: TimeStamp (hh:mm:ss)
 
 h4. Parameter "DefaultSlidingExpiration"
 
 Set default sliding expiration of keys and values. Every time keys and values are read, the sliding expiration is updated of value set. 
 Is possible to set "Sliding expiration" and "Absolute expiration" at the same time.
-Format: TimaStamp (hh:mm:ss)
+Format: TimeStamp (hh:mm:ss)
 
 Sample:
 
