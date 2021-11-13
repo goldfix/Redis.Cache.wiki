@@ -1,3 +1,3 @@
 [Home](Home)
 
-[Configuration Parameters](Configuration Parameters)
+[[Configuration Parameters]]
